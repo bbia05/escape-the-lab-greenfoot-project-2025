@@ -1,0 +1,19 @@
+import greenfoot.*;
+public class PostItWorlddd extends World
+{
+    private boolean isMixerSolved;
+    private boolean isPuzzleSolved;
+    private boolean isWirePuzzleSolved;
+    private boolean isButtonSolved;
+    private boolean isChemicalLockSolved;
+    public PostItWorlddd(boolean isPuzzleSolved, boolean isMixerSolved, boolean isWirePuzzleSolved, boolean isChemicalLockSolved, boolean isButtonSolved) 
+    {
+        super(400,430,1);
+        this.isPuzzleSolved = isPuzzleSolved;
+        this.isChemicalLockSolved = isChemicalLockSolved;
+        this.isMixerSolved = isMixerSolved;
+        this.isWirePuzzleSolved = isWirePuzzleSolved;
+        this.isButtonSolved = isButtonSolved;
+        addObject(new BackButton(isPuzzleSolved, isMixerSolved, isWirePuzzleSolved, isChemicalLockSolved, isButtonSolved), 50, 50); 
+    }
+}

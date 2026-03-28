@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+
+# BlueJ/Greenfoot metadata
+*.ctxt
+*.pkh
+*.lnx
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code specific
+.vscode/
